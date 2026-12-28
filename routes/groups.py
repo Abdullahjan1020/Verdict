@@ -10,7 +10,6 @@ from pymongo.errors import DuplicateKeyError
 from routes.helpers import get_user_or_401
 from services.leaderboard import rank_entries
 
-
 groups = Blueprint("groups", __name__, url_prefix="/api")
 MAX_MEMBERS = 30
 MAX_OWNED_GROUPS = 3
